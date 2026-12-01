@@ -13,20 +13,15 @@ U izborniku **Terminal** odaberite **New Terminal**.
 
 **Očekivani rezultat:** 
 
-```emper@DESKTOP-M720KVL UCRT64 ~/Documents
-$
-```
+`emper@DESKTOP-M720KVL UCRT64 ~/Documents`
 
 ## 2. Provjerite gdje se nalazite
 
-```bash
-pwd
-```
+`pwd`
 
 **Očekivani rezultat:** 
 
-```/c/Users/[Ime]/Documents
-```
+`/c/Users/[Ime]/Documents`
 
 ## 3. Napravite mapu i uđite u nju
 
@@ -37,8 +32,7 @@ pwd
 ```
 
 **Očekivani rezultat:** 
-```/c/Users/[Ime]/Documents/proba-terminala
-```
+`/c/Users/[Ime]/Documents/proba-terminala`
 
 ## 4. Napravite datoteku i upišite u nju tekst
 
@@ -49,8 +43,7 @@ cat biljeske.md
 
 **Očekivani rezultat:**
 
-```# Moje bilješke
-```
+`# Moje bilješke`
 
 ## 5. Dodajte još jedan redak
 
@@ -61,7 +54,8 @@ cat biljeske.md
 
 **Očekivani rezultat:** 
 
-```# Moje bilješke
+```bash
+# Moje bilješke
 - Naredba pwd ispisuje gdje se nalazim.
 ```
 
@@ -78,8 +72,7 @@ ls
 
 **Očekivani rezultat:** 
 
-```biljeske.md
-```
+`biljeske.md`
 
 Naredba `rm` trajno briše datoteku, te morate paziti da ne izbrišete nešto što će vam trebati kasnije.
 
@@ -87,8 +80,7 @@ Naredba `rm` trajno briše datoteku, te morate paziti da ne izbrišete nešto š
 
 | Poruka | Što znači | Što učiniti |
 |---|---|---|
-| `No such file or directory` | [Objasnite.] | [Objasnite.] |
-| [Druga poruka koju ste vidjeli na vježbama] | [Objasnite.] | [Objasnite.] |
+| `No such file or directory` | Datoteka ili mapa nisu pronađeni | Provjerite jeste li napravili datoteku. |
 
 ## Što dalje
 
