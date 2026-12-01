@@ -22,15 +22,13 @@ pandoc --version
 
 **Očekivani rezultat:** 
 
-```pandoc 3.13
-```
+`pandoc 3.13`
 
 ## 3. Pretvorite Markdown u Word
 
 Naredba:
 
-```pandoc README.md -o izlaz/README.docx
-```
+`pandoc README.md -o izlaz/README.docx`
 
 U Wordu biste trebali imati dokument formatiran isto kao i Markdown datoteka.
 
@@ -38,8 +36,7 @@ U Wordu biste trebali imati dokument formatiran isto kao i Markdown datoteka.
 
 Naredba:
 
-```pandoc README.md -s -o izlaz/README.html
-```
+`pandoc README.md -s -o izlaz/README.html`
 
 -s znači da je datoteka samostalna, te da će se oblikovati drukčije od datoteke napravljene naredbom bez -s. Ukratko, bit će šire margine, te će pozadina vjerojatno biti tamna s bijelim tekstom, za razliku od prošle.
 
